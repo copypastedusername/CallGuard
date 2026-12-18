@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CallShield" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FFF7F8FC</item>
+    </style>
+    <style name="Theme.CallShield.Invisible" parent="android:Theme.Translucent.NoTitleBar">
+        <item name="android:windowNoDisplay">true</item>
+    </style>
+</resources>

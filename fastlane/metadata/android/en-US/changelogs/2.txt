@@ -1,0 +1,5 @@
+- First-run setup wizard for region, protection level, and call access
+- Kazakhstan organisation allowlists and Kazakh interface language
+- Illustrated Shizuku setup guide and in-app Setup help dialog
+- Custom Owl Guardian launcher and status icons
+- Offline F-Droid build with no INTERNET or update permissions

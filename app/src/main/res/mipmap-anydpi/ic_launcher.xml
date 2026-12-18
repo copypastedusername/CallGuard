@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher icon for Android 7 and 7.1, which have no adaptive icons. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:type="linear"
+                android:angle="315"
+                android:startColor="#FF0F766E"
+                android:endColor="#FF064E3B" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/ic_owl_icon" />
+</layer-list>

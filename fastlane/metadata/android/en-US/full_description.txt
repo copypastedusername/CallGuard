@@ -1,0 +1,20 @@
+CallGuard automatically rejects advertising and spam calls using the carrier's CNAP caller label (callerDisplayName), while saved contacts, allowed organisations, and regular unmarked calls ring as usual.
+
+Under Federal Law No. 41-FZ in Russia and upcoming rules in Kazakhstan, telecom operators label incoming business and advertising calls on the network side. Instead of uploading your address book to cloud caller-ID servers or maintaining huge number databases, CallGuard reads the operator label locally on your device.
+
+Key features:
+- Rejects marked spam and advertising calls locally with no external servers or subscriptions.
+- Built-in allowed organisation lists for Russia and Kazakhstan (banks, telecom operators, delivery services, government and healthcare), with independent region toggles.
+- Priority block words that override allowed lists (defaults: "реклам" and "жарнама").
+- Call log tab showing all marked calls with one-tap controls to allow a number or company.
+- Optional automatic removal of blocked calls from the system call log.
+- Quick pause for 1, 3, or 8 hours from the app, status notification, Quick Settings tile, or home-screen shortcuts.
+- First-run setup wizard and light, dark, and system themes.
+- Interface in Russian, Kazakh, and English.
+
+How call labels are read:
+- Android 12 and newer: via InCallService and the one-time MANAGE_ONGOING_CALLS flag granted without root or a PC through Shizuku (or with one ADB command). Android stores the permission at the system level, so Shizuku can be closed afterwards and access persists across reboots.
+- Android 7 to 11: directly from the incoming-call notification (or optional root setup on Android 10–11 if your firmware omits the label from notifications).
+
+Privacy:
+The F-Droid build includes zero network permissions (no INTERNET, no REQUEST_INSTALL_PACKAGES). All filtering rules and call history stay on your device.

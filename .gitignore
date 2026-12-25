@@ -1,0 +1,12 @@
+.gradle/
+build/
+local.properties
+*.keystore
+*.jks
+.idea/
+.vscode/
+re/
+/dist/
+__pycache__/
+*.pyc
+*.stackdump
